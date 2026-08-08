@@ -189,6 +189,8 @@ IF '%yes_or_no%' == 'y' (
     winget install "Blizzard.BattleNet"
     
     winget install "Valve.Steam"
+
+    winget install "Ubisoft.Connect
     
     winget install "Nvidia.GeForceExperience"
 
