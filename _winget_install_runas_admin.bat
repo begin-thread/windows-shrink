@@ -191,6 +191,8 @@ IF '%yes_or_no%' == 'y' (
     winget install "Valve.Steam"
     
     winget install "Nvidia.GeForceExperience"
+
+    winget install "Nvidia APP"
     rem ******************************   
 )
 
