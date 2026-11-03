@@ -226,7 +226,6 @@ IF '%yes_or_no%' == 'y' (
     echo Installing...
 
     rem ******************************   
-    
     winget install "Apache.OpenOffice"
     rem ******************************   
 )
