@@ -239,6 +239,9 @@ IF '%yes_or_no%' == 'y' (
     rem ******************************   
     
     winget install "ElementLabs.LMStudio"
+    winget install "Anthropic.ClaudeCode"
+    winget install "ollama"
+
     rem ******************************   
 )
 
