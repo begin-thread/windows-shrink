@@ -244,6 +244,7 @@ IF '%yes_or_no%' == 'y' (
     winget install "ElementLabs.LMStudio"
     winget install "Anthropic.ClaudeCode"
     winget install "ollama"
+    winget install "Anthropic.Claude"
 
     rem ******************************   
 )
@@ -382,6 +383,14 @@ powercfg /x -disk-timeout-ac 0
 powercfg /x -monitor-timeout-ac 300
 powercfg /x -standby-timeout-ac 0
 @echo off
+
+
+@echo off
+echo *************************************************************************
+echo Pagefile....
+echo *************************************************************************
+powershell -command "Get-CimInstance -ClassName Win32_ComputerSystem | Set-CimInstance -Property @{AutomaticManagedPagefile=$true}"
+
 
 echo *************************************************************************
 echo End
