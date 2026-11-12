@@ -163,6 +163,7 @@ IF '%yes_or_no%' == 'y' (
     rem winget install "Microsoft.VisualStudio.2022.Community"
 
     winget install "GitHub.cli"
+    winget install --id Git.Git -e
 
     rem winget install "Slack"
     winget install Slack --id 9WZDNCRDK3WP
