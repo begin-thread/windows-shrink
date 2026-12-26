@@ -100,8 +100,7 @@ IF '%yes_or_no%' == 'y' (
     echo Installing...
 
     rem ******************************   
-    rem winget install "Spotify"
-    
+    winget install "Spotify"
     winget install "NCHSoftware.VideoPad"
     winget install "VideoLAN.VLC"
 
