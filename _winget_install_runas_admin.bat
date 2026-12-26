@@ -164,6 +164,8 @@ IF '%yes_or_no%' == 'y' (
     winget install "GitHub.cli"
     winget install --id Git.Git -e
 
+    winget install --id Python.Python.3.12 -e --source winget --scope user    
+
     rem winget install "Slack"
     winget install Slack --id 9WZDNCRDK3WP
 
