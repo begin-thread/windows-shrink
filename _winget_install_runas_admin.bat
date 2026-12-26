@@ -195,13 +195,15 @@ IF '%yes_or_no%' == 'y' (
     winget install "Nvidia.GeForceExperience"
 
     winget install "Nvidia APP"
+
+    winget install -e --id Asus.ArmouryCrate    
     rem ******************************   
 )
 
 REM ###############################################################################################
 @echo off
 echo *************************************************************************
-set /p yes_or_no="Install OFFICE software (y/n)?"
+set /p yes_or_no="Install WORK software (y/n)?"
 echo *************************************************************************
 
 IF '%yes_or_no%' == 'y' (
