@@ -205,7 +205,7 @@ IF '%yes_or_no%' == 'y' (
 REM ###############################################################################################
 @echo off
 echo *************************************************************************
-set /p yes_or_no="Install WORK software (y/n)?"
+set /p yes_or_no="Install OFFICE-REMOTE-WORK software (y/n)?"
 echo *************************************************************************
 
 IF '%yes_or_no%' == 'y' (
@@ -217,6 +217,8 @@ IF '%yes_or_no%' == 'y' (
     winget install "Jabra.Direct"
     
     winget install "Microsoft.Teams"
+
+    winget install --id Citrix.Workspace -e 
     rem ******************************   
     
 )
