@@ -268,7 +268,8 @@ IF '%yes_or_no%' == 'y' (
     rem ******************************   
     winget install CrystalDewWorld.CrystalDiskInfo
     winget install -e --id Corsair.iCUE.3
-    
+    winget search "Samsung Magician"
+    winget install -e --id SanDisk.Dashboard
     rem ******************************   
 )
 
